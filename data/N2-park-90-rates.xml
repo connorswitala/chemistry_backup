@@ -1,0 +1,60 @@
+<chemistry version="N2-park-90-rates">
+
+    <!-- Reaction list:-->
+    <!-- N2 + M = N + N + M--> 
+
+
+    <species>
+
+        <num_species>
+        2
+        </num_species>
+
+        <species_names>
+            <sp name="N2"/>
+            <sp name="N"/>
+        </species_names>
+
+    </species>
+
+
+    <reactions>
+
+        <num_reactions>
+        1
+        </num_reactions>
+
+        <reaction id="0" ionized="false">
+
+            <equation>
+            N2 + M = N + N + M
+            </equation>
+
+            <reactants>
+                <sp name="N2" nu="1"/>
+            </reactants>
+
+            <products>
+                <sp name="N" nu="2"/>
+            </products>
+
+            <rate>
+                <C units="cm^3/(mol-sec)">7.0e21</C>
+                <txf>0.5</txf>
+                <txb>1.0</txb>
+                <tef>0.0</tef>
+                <teb>0.0</teb>
+                <N>-1.6</N>
+                <Ea>113200.0</Ea>
+            </rate>
+
+            <third-body>
+                <eff sp="N2" efficiency="1.0"/>
+                <eff sp="N" efficiency="4.2857142857"/>                   
+            </third-body>
+
+        </reaction>
+
+
+    </reactions>
+</chemistry>

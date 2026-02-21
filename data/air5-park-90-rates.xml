@@ -1,0 +1,195 @@
+<chemistry version="5sp-park-90-rates">
+
+    <!-- Reaction list:-->
+    <!-- O2 + M = O + O + M -->
+    <!-- NO + M = N + O + M -->
+    <!-- N2 + M = N + N + M -->
+    <!-- N2 + O = NO + N -->
+    <!-- NO + O = O2 + N -->    
+
+    <species>
+
+        <num_species>
+        5
+        </num_species>
+
+        <species_names>
+            <sp name="N2"/>
+            <sp name="O2"/>
+            <sp name="NO"/>
+            <sp name="N"/>
+            <sp name="O"/>
+        </species_names>
+
+    </species>
+
+
+    <reactions>
+
+        <num_reactions>
+        5
+        </num_reactions>
+
+        <!-- Dissociation reactions -->
+
+        <reaction id="0" ionized="false">
+
+            <equation>
+            O2 + M = O + O + M
+            </equation>
+
+            <reactants>
+                <sp name="O2" nu="1"/>
+            </reactants>
+
+            <products>
+                <sp name="O" nu="2"/>
+            </products>
+
+            <rate>
+                <C units="cm^3/(mol-sec)">2.0e21</C>
+                <txf>0.5</txf>
+                <txb>1.0</txb>
+                <tef>0.0</tef>
+                <teb>0.0</teb>
+                <N>-1.5</N>
+                <Ea>59500.0</Ea>
+            </rate>
+
+            <third-body>
+                <eff sp="O2" efficiency="1.0"/>
+                <eff sp="NO" efficiency="1.0"/>
+                <eff sp="N2" efficiency="1.0"/>
+                <eff sp="O" efficiency="5.0"/>
+                <eff sp="N" efficiency="5.0"/>                   
+            </third-body>
+
+        </reaction>
+
+        <reaction id="1" ionized="false">
+
+            <equation>
+            NO + M = N + O + M
+            </equation>
+
+            <reactants>
+                <sp name="NO" nu="1"/>
+            </reactants>
+
+            <products>
+                <sp name="N" nu="1"/>
+                <sp name="O" nu="1"/>
+            </products>
+
+            <rate>
+                <C units="cm^3/(mol-sec)">5.0e15</C>
+                <txf>0.5</txf>
+                <txb>1.0</txb>
+                <tef>0.0</tef>
+                <teb>0.0</teb>
+                <N>0.0</N>
+                <Ea>75500.0</Ea>
+            </rate>
+
+            <third-body>
+                <eff sp="O2" efficiency="1.0"/>
+                <eff sp="NO" efficiency="22.0"/>
+                <eff sp="N2" efficiency="1.0"/>
+                <eff sp="O" efficiency="22.0"/>
+                <eff sp="N" efficiency="22.0"/>                   
+            </third-body>
+
+        </reaction>
+
+        <reaction id="2" ionized="false">
+
+            <equation>
+            N2 + M = N + N + M
+            </equation>
+
+            <reactants>
+                <sp name="N2" nu="1"/>
+            </reactants>
+
+            <products>
+                <sp name="N" nu="2"/>
+            </products>
+
+            <rate>
+                <C units="cm^3/(mol-sec)">7.0e21</C>
+                <txf>0.5</txf>
+                <txb>1.0</txb>
+                <tef>0.0</tef>
+                <teb>0.0</teb>
+                <N>-1.6</N>
+                <Ea>113200.0</Ea>
+            </rate>
+
+            <third-body>
+                <eff sp="O2" efficiency="1.0"/>
+                <eff sp="NO" efficiency="1.0"/>
+                <eff sp="N2" efficiency="1.0"/>
+                <eff sp="O" efficiency="4.2857142857"/>
+                <eff sp="N" efficiency="4.2857142857"/>                   
+            </third-body>
+
+        </reaction>
+
+        <reaction id="3" ionized="false">
+
+            <equation>
+            N2 + O = NO + N 
+            </equation>
+
+            <reactants>
+                <sp name="N2" nu="1"/>
+                <sp name="O" nu="1"/>
+            </reactants>
+
+            <products>
+                <sp name="NO" nu="1"/>
+                <sp name="N" nu="1"/>
+            </products>
+
+            <rate>
+                <C units="cm^3/(mol-sec)">6.4e17</C>
+                <txf>1.0</txf>
+                <txb>1.0</txb>
+                <tef>0.0</tef>
+                <teb>0.0</teb>
+                <N>-1.0</N>
+                <Ea>38400.0</Ea>
+            </rate>
+
+        </reaction>
+
+        <reaction id="4" ionized="false">
+
+            <equation>
+            NO + O = O2 + N 
+            </equation>      
+
+            <reactants>
+                <sp name="NO" nu="1"/>
+                <sp name="O" nu="1"/>
+            </reactants>
+
+            <products>
+                <sp name="O2" nu="1"/>
+                <sp name="N" nu="1"/>
+            </products>
+
+            <rate>
+                <C units="cm^3/(mol-sec)">8.4e12</C>
+                <txf>1.0</txf>
+                <txb>1.0</txb>
+                <tef>0.0</tef>
+                <teb>0.0</teb>
+                <N>0.0</N>
+                <Ea>19400.0</Ea>
+            </rate>
+
+        </reaction>
+
+    </reactions>
+</chemistry>

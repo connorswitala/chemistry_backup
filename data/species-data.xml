@@ -1,0 +1,90 @@
+<species_data version="1.0">         
+    <species>
+        <name>N2</name>
+        <MW>0.028013400</MW>
+        <vibc1>2358.57</vibc1> 
+        <hf>0.0</hf>
+        <rdof>1</rdof>
+    </species>
+
+    <species>
+        <name>N</name>
+        <MW>0.014006700</MW>
+        <vibc1>0.0</vibc1>
+        <hf>3.3621610000e7</hf>
+        <rdof>0</rdof>
+    </species>
+
+    <species>
+        <name>O2</name>
+        <MW>0.031998800</MW>
+        <vibc1>1580.19</vibc1>
+        <hf>0.0</hf>
+        <rdof>1</rdof>
+    </species>
+
+    <species>
+        <name>O</name>
+        <MW>0.015999400</MW>
+        <vibc1>0.0</vibc1>
+        <hf>1.5420000000e7</hf>
+        <rdof>0</rdof>
+    </species>
+
+    <species>
+        <name>NO</name>
+        <MW>0.030006100</MW>
+        <vibc1>1904.2</vibc1>
+        <hf>2.9961230000e6</hf>
+        <rdof>1</rdof>
+    </species>
+
+    <species>
+        <name>N2+</name>
+        <MW>0.028012851</MW>
+        <vibc1>2207.0</vibc1>
+        <hf>5.3700000000e7</hf>
+        <rdof>1</rdof>
+    </species>
+
+    <species>
+        <name>O2+</name>
+        <MW>0.031998251</MW>
+        <vibc1>1904.7</vibc1>
+        <hf>3.6370000000e7</hf>
+        <rdof>1</rdof>
+    </species>
+
+    <species>
+        <name>NO+</name>
+        <MW>0.030005551</MW>
+        <vibc1>2376.42</vibc1>
+        <hf>3.2834800000e7</hf>
+        <rdof>1</rdof>
+    </species>
+
+    <species>
+        <name>N+</name>
+        <MW>0.030005551</MW>
+        <vibc1>0.0</vibc1>
+        <hf>1.3400000000e8</hf>
+        <rdof>0</rdof>
+    </species>
+
+    <species>
+        <name>O+</name>
+        <MW>0.030005551</MW>
+        <vibc1>0.0</vibc1>
+        <hf>9.7560000000e7</hf>
+        <rdof>1</rdof>
+    </species>
+
+    <species>
+        <name>e-</name>
+        <MW>0.030005551</MW>
+        <vibc1>0.0</vibc1>
+        <hf>0.0000000000e0</hf>
+        <rdof>1</rdof>
+    </species>
+
+</species_data>

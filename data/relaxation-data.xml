@@ -1,0 +1,108 @@
+<relaxation_data version="1.0">
+
+    <relaxation>
+
+        <s>N2</s>
+
+        <collider>
+            <r>N</r>
+            <A>180.0</A>
+            <B>0.0262</B>
+        </collider>
+
+        <collider>
+            <r>O</r>
+            <A>72.4</A>
+            <B>0.0150</B>
+        </collider>
+
+        <collider>
+            <r>N2</r>
+            <A>221.0</A>
+            <B>0.0290</B>
+        </collider>
+
+        <collider>
+            <r>O2</r>
+            <A>229.0</A>
+            <B>0.0295</B>
+        </collider>
+
+        <collider>
+            <r>NO</r>
+            <A>225.0</A>
+            <B>0.0293</B>
+        </collider>
+    </relaxation>
+
+    <relaxation>
+        <s>O2</s>
+
+        <collider>
+            <r>N</r>
+            <A>72.4</A>
+            <B>0.015</B>
+        </collider>
+
+        <collider>
+            <r>O</r>
+            <A>47.7</A>
+            <B>0.059</B>
+        </collider>
+
+        <collider>
+            <r>N2</r>
+            <A>134.0</A>
+            <B>0.0295</B>
+        </collider>
+
+        <collider>
+            <r>O2</r>
+            <A>138.0</A>
+            <B>0.030</B>
+        </collider>
+
+        <collider>
+            <r>NO</r>
+            <A>136.0</A>
+            <B>0.0298</B>
+        </collider>
+
+    </relaxation>
+
+    <relaxation>
+        <s>NO</s>
+
+        <collider>
+            <r>N</r>
+            <A>49.5</A>
+            <B>0.042</B>
+        </collider>
+
+        <collider>
+            <r>O</r>
+            <A>49.5</A>
+            <B>0.042</B>
+        </collider>
+
+        <collider>
+            <r>N2</r>
+            <A>49.5</A>
+            <B>0.042</B>
+        </collider>
+
+        <collider>
+            <r>O2</r>
+            <A>49.5</A>
+            <B>0.042</B>
+        </collider>
+
+        <collider>
+            <r>NO</r>
+            <A>49.5</A>
+            <B>0.042</B>
+        </collider>
+
+    </relaxation>
+
+</relaxation_data>
